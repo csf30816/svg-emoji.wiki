@@ -8,62 +8,62 @@ Now for the full list of our supported Emoji Codes and Text Emoji's:
 
 <img src="https://csf30816.github.io/svg-emoji/emojis/smile.svg" width="100px">
 
-`:smile:` and `:)`
+`:smile:`, `🙂`, and `:)`
 
 <img src="https://csf30816.github.io/svg-emoji/emojis/big-smile.svg" width="100px">
 
-`:big-smile:` and `:D`
+`:big-smile:`, `😀`, and `:D`
 
 <img src="https://csf30816.github.io/svg-emoji/emojis/frown.svg" width="100px">
 
-`:frown:` and `:(`
+`:frown:`, `🙁`, and `:(`
 
 <img src="https://csf30816.github.io/svg-emoji/emojis/big-frown.svg" width="100px">
 
-`:big-frown:`, `:gasp:`, and `D:`
+`:big-frown:`, `:gasp:`, `😦`, and `D:`
 
 <img src="https://csf30816.github.io/svg-emoji/emojis/tongue.svg" width="100px">
 
-`:tongue:` and `:P`
+`:tongue:`, `😛`, and `:P`
 
 <img src="https://csf30816.github.io/svg-emoji/emojis/neutral.svg" width="100px">
 
-`:neutral:`, `:plain:`, and `:|`
+`:neutral:`, `😐`, `:plain:`, and `:|`
 
 <img src="https://csf30816.github.io/svg-emoji/emojis/dead.svg" width="100px">
 
-`:dead:`, `:dizzy:`, and `xO`
+`:dead:`, `😵`, `:dizzy:`, and `xO`
 
 <img src="https://csf30816.github.io/svg-emoji/emojis/wink.svg" width="100px">
 
-`:wink:` and `;)`
+`:wink:`, `😉`, and `;)`
 
 <img src="https://csf30816.github.io/svg-emoji/emojis/cry.svg" width="100px">
 
-`:cry:` and `:crying:`
+`:cry:`, `😭`, `😢`, and `:crying:`
 
 <img src="https://csf30816.github.io/svg-emoji/emojis/heart-eyes.svg" width="100px">
 
-`:heart-eyes:`
+`:heart-eyes:` and `😍`
 
 <img src="https://csf30816.github.io/svg-emoji/emojis/raging.svg" width="100px">
 
-`:raging:` and `angry-red`
+`:raging:`, `😡`, and `angry-red`
 
 <img src="https://csf30816.github.io/svg-emoji/emojis/mad.svg" width="100px">
 
-`:angry:` and `:mad:`
+`:angry:`, `😠`, and `:mad:`
 
 <img src="https://csf30816.github.io/svg-emoji/emojis/teeth.svg" width="100px">
 
-`:teeth:` and `:wide-smile:`
+`:teeth:`, `😁`, and `:wide-smile:`
 
 <img src="https://csf30816.github.io/svg-emoji/emojis/thumbs-up.svg" width="100px">
 
-`:thumbs-up:` and `:up:`
+`:thumbs-up:`, `👍`, and `:up:`
 
 <img src="https://csf30816.github.io/svg-emoji/emojis/thumbs-down.svg" width="100px">
 
-`:thumbs-down:` and `:down:`
+`:thumbs-down:`, `👎`, and `:down:`
 
 There will be more SVG Emoji's to come later but these are the only ones right now.
