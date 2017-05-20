@@ -6,6 +6,8 @@ Although, if you have a big site you may want this:
 
 `<script src="https://csf30816.github.io/svg-emoji/src/slow-emoji.js"></script>`
 
+The difference is that the version for slow sites repeats the function every second, although the normal script repeats itself every 300 milliseconds (less then half a second!).
+
 You just put that in your `<head>` tag.
 
 > Example: <br>
