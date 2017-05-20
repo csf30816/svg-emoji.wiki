@@ -58,4 +58,12 @@ Now for the full list of our supported Emoji Codes and Text Emoji's:
 
 `:teeth:` and `:wide-smile:`
 
+<img src="https://csf30816.github.io/svg-emoji/emojis/thumbs-up.svg" width="100px">
+
+`:thumbs-up:` and `:up:`
+
+<img src="https://csf30816.github.io/svg-emoji/emojis/thumbs-down.svg" width="100px">
+
+`:thumbs-down:` and `:down:`
+
 There will be more SVG Emoji's to come later but these are the only ones right now.
