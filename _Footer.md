@@ -1,0 +1,1 @@
+&copy; 2017 [SVG Emoji](svgemoji.cf) (Hey it rhymes!)
