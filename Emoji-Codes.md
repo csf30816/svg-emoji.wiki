@@ -54,4 +54,8 @@ Now for the full list of our supported Emoji Codes and Text Emoji's:
 
 `:angry:` and `:mad:`
 
+<img src="https://csf30816.github.io/svg-emoji/emojis/teeth.svg" width="100px">
+
+`:teeth:` and `:wide-smile:`
+
 There will be more SVG Emoji's to come later but these are the only ones right now.
