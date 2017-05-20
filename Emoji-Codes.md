@@ -32,7 +32,7 @@ Now for the full list of our supported Emoji Codes and Text Emoji's:
 
 <img src="https://csf30816.github.io/svg-emoji/emojis/dead.svg" width="100px">
 
-`:dead:` and `xO`
+`:dead:`, `:dizzy:`, and `xO`
 
 <img src="https://csf30816.github.io/svg-emoji/emojis/wink.svg" width="100px">
 
