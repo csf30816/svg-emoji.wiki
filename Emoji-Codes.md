@@ -46,4 +46,12 @@ Now for the full list of our supported Emoji Codes and Text Emoji's:
 
 `:heart-eyes:`
 
+<img src="https://csf30816.github.io/svg-emoji/emojis/raging.svg" width="100px">
+
+`:raging:` and `angry-red`
+
+<img src="https://csf30816.github.io/svg-emoji/emojis/mad.svg" width="100px">
+
+`:angry:` and `:mad:`
+
 There will be more SVG Emoji's to come later but these are the only ones right now.
