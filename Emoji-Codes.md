@@ -28,4 +28,4 @@ Now for the full list of our supported Emoji Codes and Text Emoji's:
 
 <img src="https://csf30816.github.io/svg-emoji/emojis/neutral.svg" width="100px">
 
-`:neutral:`, `plain`, and `:|`
+`:neutral:`, `:plain:`, and `:|`
