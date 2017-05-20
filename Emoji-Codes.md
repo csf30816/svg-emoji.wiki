@@ -45,3 +45,5 @@ Now for the full list of our supported Emoji Codes and Text Emoji's:
 <img src="https://csf30816.github.io/svg-emoji/emojis/heart-eyes.svg" width="100px">
 
 `:heart-eyes:`
+
+There will be more SVG Emoji's to come later but these are the only ones right now.
