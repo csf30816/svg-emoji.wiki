@@ -2,6 +2,10 @@ So you want SVG Emoji on your website? If the answer is yes then this page is fo
 
 `<script src="https://csf30816.github.io/svg-emoji/src/emoji.js"></script>`
 
+Although, if you have a big site you may want this:
+
+`<script src="https://csf30816.github.io/svg-emoji/src/slow-emoji.js"></script>`
+
 You just put that in your `<head>` tag.
 
 > Example: <br>
