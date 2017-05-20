@@ -18,3 +18,6 @@ Now for the full list of our supported Emoji Codes and Text Emoji's:
 
 `:frown:` and `:(`
 
+<img src="https://csf30816.github.io/svg-emoji/emojis/big-frown.svg" width="100px">
+
+`:big-frown:` and `D:`
