@@ -1,5 +1,5 @@
-Welcome to the SVG Emoji wiki!
+## Welcome to the SVG Emoji wiki!
 
-Important pages:
+### Important pages:
 
-[Emoji Codes](https://github.com/csf30816/svg-emoji/wiki/Emoji_Codes)
+[Emoji Codes](https://github.com/csf30816/svg-emoji/wiki/Emoji-Codes)
