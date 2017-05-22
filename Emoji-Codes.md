@@ -66,4 +66,8 @@ Now for the full list of our supported Emoji Codes and Text Emoji's:
 
 `:thumbs-down:`, `👎`, and `:down:`
 
+<img src="https://csf30816.github.io/svg-emoji/emojis/turtle.svg" width="100px">
+
+`🐢`, and `:turtle:`
+
 There will be more SVG Emoji's to come later but these are the only ones right now.
